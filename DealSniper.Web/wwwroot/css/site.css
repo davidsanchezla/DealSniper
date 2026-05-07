@@ -1,0 +1,91 @@
+:root {
+    --primary-neon: #00ff88;
+    --secondary-neon: #00e5ff;
+    --bg-dark: #0b0f1a;
+    --card-bg: rgba(30, 41, 59, 0.7);
+}
+
+/* --- CONFIGURACI�N PARA EL STICKY FOOTER --- */
+html, body {
+    height: 100%;
+}
+
+body {
+    background: radial-gradient(circle at top right, #1e293b, #0b0f1a);
+    font-family: 'Inter', sans-serif;
+    color: #f8fafc;
+    display: flex; /* ACTIVAR FLEXBOX */
+    flex-direction: column; /* TODO EN VERTICAL */
+    min-height: 100vh;
+}
+
+/* Este main ocupar� todo el espacio sobrante empujando al footer */
+main.flex-grow-1 {
+    flex: 1 0 auto;
+}
+
+.footer {
+    flex-shrink: 0; /* Impide que se encoja */
+    background: rgba(11, 15, 26, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-top: 2px solid var(--primary-neon) !important;
+    padding: 1.5rem 0;
+    box-shadow: 0 -10px 30px rgba(0, 255, 136, 0.2);
+    /* FORZAMOS POSICI�N RELATIVA PARA QUE NO SOLAPE */
+    position: relative !important;
+    bottom: auto !important;
+    z-index: 1000;
+}
+
+/* Efecto Cristal (Glassmorphism) */
+.glass-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+    .glass-card:hover {
+        border-color: var(--primary-neon);
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 255, 136, 0.1);
+    }
+
+/* Precios con brillo */
+.price-tag {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.target-price {
+    color: var(--secondary-neon);
+}
+
+/* Botones con estilo */
+.btn-neon {
+    background: transparent;
+    border: 2px solid var(--primary-neon);
+    color: var(--primary-neon);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 8px;
+}
+
+    .btn-neon:hover {
+        background: var(--primary-neon);
+        color: #000;
+        box-shadow: 0 0 20px var(--primary-neon);
+    }
+
+/* Animación de parpadeo verde para actualizaciones de precio */
+@keyframes price-flash {
+    0%, 100% { background-color: transparent; }
+    50% { background-color: rgba(0, 255, 136, 0.3); box-shadow: 0 0 30px rgba(0, 255, 136, 0.5); }
+}
+
+.price-flash {
+    animation: price-flash 1s ease-in-out 3;
+}

@@ -1,0 +1,176 @@
+﻿@using System.Linq
+@using System.Globalization
+@model IEnumerable<DealSniper.Web.Models.Product>
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-end mb-5">
+        <div>
+            <h1 class="fw-800 display-4 mb-0" style="letter-spacing: -2px;">SISTEMA <span class="text-success">SNIPER</span></h1>
+            <p class="text-muted text-uppercase small fw-bold">Vigilancia de activos en tiempo real</p>
+        </div>
+        <a asp-action="Create" class="btn btn-neon px-4 py-2">
+            <i class="bi bi-crosshair"></i> Nuevo Objetivo
+        </a>
+    </div>
+
+    <div class="row g-4">
+        @foreach (var item in Model)
+        {
+            <div class="col-md-6 col-lg-4">
+                <div id="product-@item.Id" class="glass-card p-4 h-100 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <h3 class="h5 fw-bold mb-0">@item.Name</h3>
+                        <span class="badge rounded-pill bg-dark border border-secondary text-secondary">ID: #@item.Id</span>
+                    </div>
+
+                    <div class="row g-2 mb-4">
+                        <div class="col-6">
+                            <small class="text-muted d-block text-uppercase">Actual</small>
+                            <span class="price-tag price-current @(item.CurrentPrice <= item.TargetPrice ? "text-success fw-bold" : "text-white")">
+                                @item.CurrentPrice.ToString("N2")€
+                                @if (item.CurrentPrice <= item.TargetPrice)
+                                {
+                                    <i class="bi bi-fire ms-1 text-danger"></i>
+                                }
+                            </span>
+                        </div>
+                        <div class="col-6 border-start border-secondary ps-3">
+                            <small class="text-muted d-block text-uppercase">Objetivo</small>
+                            <span class="price-tag target-price">@item.TargetPrice.ToString("N2")€</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="text-muted">MÍNIMO HISTÓRICO:</span>
+                        <span class="fw-bold text-info">
+                            @* Buscamos el precio más bajo en toda la lista de PriceHistory *@
+                            @if (item.PriceHistory != null && item.PriceHistory.Any())
+                            {
+                                @item.PriceHistory.Min(h => h.Price).ToString("N2")
+                        
+                                @:€
+                            }
+                            else
+                            {
+                                @:--
+                            }
+                        </span>
+                    </div>
+
+                    <div class="mb-3 bg-dark rounded p-2" style="background-color: rgba(0,0,0,0.2) !important;">
+                        <canvas id="chart-@item.Id" style="height: 80px; width: 100%;"></canvas>
+                    </div>
+
+                    <div class="mt-auto">
+
+                        <form asp-action="CheckPrice" asp-route-id="@item.Id" method="post" class="mb-3">
+                            <button type="submit" class="btn btn-neon w-100 shadow-sm">
+                                <i class="bi bi-radar"></i> ESCANEAR AHORA
+                            </button>
+                        </form>
+
+                        <div class="d-flex gap-2 mb-3">
+                            <a href="@item.Url" target="_blank" class="btn btn-sm btn-dark flex-grow-1 border-secondary">
+                                <i class="bi bi-box-arrow-up-right me-1"></i> Fuente
+                            </a>
+                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-dark">
+                                <i class="bi bi-pencil"></i>
+                            </a>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted last-checked">
+                                <i class="bi bi-clock-history me-1"></i> @item.LastChecked.ToString("HH:mm")
+                            </small>
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="text-danger small text-decoration-none">Eliminar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.7/signalr.min.js"></script>
+<script>
+    // Diccionario para guardar las instancias de los gráficos y poder actualizarlos en vivo
+    const productCharts = {};
+
+    document.addEventListener("DOMContentLoaded", function() {
+        @foreach (var item in Model)
+        {
+                <text>
+                var ctx = document.getElementById('chart-@item.Id').getContext('2d');
+
+                // Creamos el gráfico y lo guardamos en nuestro diccionario
+                productCharts[@item.Id] = new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        // EJE X: Historial ordenado
+                        labels: [@Html.Raw(string.Join(",", item.PriceHistory.OrderBy(h => h.Date).Select(h => $"'{h.Date:dd/MM HH:mm}'")))],
+                        datasets: [{
+                            label: 'Precio',
+                            data: [@(string.Join(",", item.PriceHistory.OrderBy(h => h.Date).Select(h => h.Price.ToString(System.Globalization.CultureInfo.InvariantCulture))))],
+                            borderColor: '#00ff88',
+                            backgroundColor: 'rgba(0, 255, 136, 0.1)',
+                            borderWidth: 2,
+                            pointRadius: 2,
+                            fill: true,
+                            tension: 0.4
+                        }]
+                    },
+                    options: {
+                        plugins: { legend: { display: false } },
+                        scales: { x: { display: false }, y: { display: false } },
+                        maintainAspectRatio: false,
+                        responsive: true
+                    }
+                });
+                </text>
+        }
+
+        // --- CONFIGURACIÓN DE SIGNALR ---
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/hubs/prices")
+            .withAutomaticReconnect()
+            .build();
+
+        connection.on("PriceUpdated", function (data) {
+            const card = document.getElementById("product-" + data.id);
+            if (!card) return;
+
+            // 1. Actualizar Precio Actual
+            const priceEl = card.querySelector(".price-current");
+            const priceValue = parseFloat(data.currentPrice);
+
+            if (priceEl) {
+                priceEl.textContent = priceValue.toFixed(2) + "€";
+
+                // Lógica del icono de fuego
+                if (priceValue <= data.targetPrice) {
+                    priceEl.classList.add("text-success", "fw-bold");
+                    if (!priceEl.querySelector(".bi-fire")) {
+                        priceEl.innerHTML += ' <i class="bi bi-fire ms-1 text-danger"></i>';
+                    }
+                } else {
+                    priceEl.classList.remove("text-success", "fw-bold");
+                    const fireIcon = priceEl.querySelector(".bi-fire");
+                    if (fireIcon) fireIcon.remove();
+                }
+            }
+
+            // 2. Actualizar Hora
+            const timeEl = card.querySelector(".last-checked");
+            if (timeEl) {
+                timeEl.innerHTML = '<i class="bi bi-clock-history me-1"></i> ' + data.lastChecked;
+            }
+
+            // 3. Efecto Visual
+            card.classList.add("price-flash");
+            setTimeout(() => card.classList.remove("price-flash"), 3000);
+        });
+
+        connection.start().catch(err => console.error("SignalR Error: ", err));
+    });
+</script>

@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\services\\telegramservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\services\\telegramservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\services\\pricescannerworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\services\\pricescannerworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\services\\pricescraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\services\\pricescraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|c:\\users\\david\\source\\repos\\dealsniper.web\\dealsniper.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F1FDD850-8B27-4BBD-BFE2-42777704D9D4}|DealSniper.Web\\DealSniper.Web.csproj|solutionrelative:dealsniper.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "DealSniper.Web\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwFQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T11:47:09.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "DealSniper.Web\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "DealSniper.Web\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-26T11:47:03.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PriceScraper.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Services\\PriceScraper.cs",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Services\\PriceScraper.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Services\\PriceScraper.cs",
+              "RelativeToolTip": "DealSniper.Web\\Services\\PriceScraper.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwCYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T08:01:06.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TelegramService.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Services\\TelegramService.cs",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Services\\TelegramService.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Services\\TelegramService.cs",
+              "RelativeToolTip": "DealSniper.Web\\Services\\TelegramService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T07:48:43.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "DealSniper.Web\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAQwF4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T18:20:46.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "DealSniper.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "DealSniper.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-25T18:09:25.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DealSniper.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-25T18:05:58.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PriceScannerWorker.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Services\\PriceScannerWorker.cs",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Services\\PriceScannerWorker.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Services\\PriceScannerWorker.cs",
+              "RelativeToolTip": "DealSniper.Web\\Services\\PriceScannerWorker.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:22:37.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DealSniper.Web\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\appsettings.Development.json",
+              "RelativeToolTip": "DealSniper.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T15:11:01.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Program.cs",
+              "RelativeDocumentMoniker": "DealSniper.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\DealSniper.Web\\DealSniper.Web\\Program.cs",
+              "RelativeToolTip": "DealSniper.Web\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:46:55.031Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
